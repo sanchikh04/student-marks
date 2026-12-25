@@ -9,6 +9,7 @@ int main() {
         scanf("%d", &marks[i]);
         total += marks[i];
     }
-    printf("%s, your total marks are: %d\n", name, total);
+    float percentage=total/3.0;
+    printf("%s, your total marks are %d and percentage is: %.2f\n", name, total, percentage);
     return 0;
 }
